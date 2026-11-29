@@ -1,0 +1,14 @@
+sub = ["Sourov", "Ayshi", "Roy", "Paul"]
+print(sub)
+
+print(sub[0]) #print 0th indes value
+
+print(sub[2:]) #print from index 2
+print(sub[-1]) #reverse print
+
+print("Sourov" in sub)
+print("Ayshi" not in sub)
+
+print(sub + ["Love", "You"]) #add element
+
+print(sub * 3) #string print 3 times
